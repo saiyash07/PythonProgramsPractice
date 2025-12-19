@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav",
+    "age": 18,
+    "city": "Mumbai",
+    "marks": 87
+  },
+  {
+    "id": 2,
+    "name": "Siya",
+    "age": 19,
+    "city": "Delhi",
+    "marks": 92
+  },
+  {
+    "id": 3,
+    "name": "Rehan",
+    "age": 17,
+    "city": "Bangalore",
+    "marks": 76
+  },
+  {
+    "id": 4,
+    "name": "Meera",
+    "age": 18,
+    "city": "Chennai",
+    "marks": 81
+  },
+  {
+    "id": 5,
+    "name": "Kabir",
+    "age": 19,
+    "city": "Pune",
+    "marks": 95
+  }
+]
